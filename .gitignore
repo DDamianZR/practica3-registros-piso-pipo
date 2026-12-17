@@ -1,11 +1,5 @@
 node_modules/
 dist/
-coverage/
+.env
 *.log
-.vite/
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-desktop.ini
-*.local
+.playwright-mcp/

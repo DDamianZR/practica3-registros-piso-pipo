@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Laboratorio interactivo de registros PIPO y PISO de 4 bits: simulación web y circuito con Arduino."
-    />
-    <link rel="icon" href="./favicon.svg" />
-    <title>Registros PIPO y PISO · Laboratorio de 4 bits</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark'; } catch (e) {}</script>
+  <title>Práctica 3: Registros PISO y PIPO</title>
+  <meta name="description" content="Simulador de un registro de 4 bits con carga paralela y salida paralela (PIPO) o serie (PISO) en Arduino UNO: protoboard interactiva con LCD, circuito lógico con flip-flops D y multiplexores, tabla de funcionamiento, carta de tiempos, guía de conexiones y sketch.">
+  <link rel="icon" href="kit/icono.svg">
+  <link rel="stylesheet" href="kit/kit.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <noscript><p style="padding:1rem">Esta página es un simulador y necesita JavaScript.</p></noscript>
+</body>
 </html>
